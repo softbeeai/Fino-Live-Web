@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fino-live-web.vercel.app/sitemap.xml
